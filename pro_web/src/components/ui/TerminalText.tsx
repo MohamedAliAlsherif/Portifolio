@@ -14,7 +14,7 @@ export const TerminalText = ({ text, speed = 30, className, onComplete }: Termin
     useEffect(() => {
         let i = 0;
         const intervalId = setInterval(() => {
-            setDisplayedText((prev) => text.slice(0, i + 1));
+            setDisplayedText(() => text.slice(0, i + 1));
             i++;
             if (i > text.length) {
                 clearInterval(intervalId);

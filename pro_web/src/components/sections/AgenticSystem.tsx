@@ -2,7 +2,7 @@
 import React from 'react';
 import { SectionHeader } from '../ui/SectionHeader';
 import { motion } from 'framer-motion';
-import { Database, Bot, BrainCircuit, Terminal, ArrowDown } from 'lucide-react';
+import { Database, Bot, BrainCircuit, Terminal } from 'lucide-react';
 import { StaggerContainer } from '../motion/StaggerContainer';
 
 export const AgenticSystem = () => {

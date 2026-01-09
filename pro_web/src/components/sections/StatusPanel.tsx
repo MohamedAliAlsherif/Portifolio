@@ -1,5 +1,5 @@
 "use client";
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
 import { NeonCard } from '../ui/NeonCard';
 import { Cpu, Trophy, Network, Code2 } from 'lucide-react';
 import { StaggerContainer } from '../motion/StaggerContainer';

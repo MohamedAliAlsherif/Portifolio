@@ -23,7 +23,7 @@ export const About = () => {
                         <span className="text-cyan-400 font-bold">AI-Focused System Architect. Autonomous Agent Builder.</span>
                     </motion.p>
                     <motion.p variants={{ hidden: { opacity: 0, x: -10 }, visible: { opacity: 1, x: 0 } }}>
-                        I don't just build applications—I architect intelligence. As a Computer Science student at{" "}
+                        I don&apos;t just build applications—I architect intelligence. As a Computer Science student at{" "}
                         <span className="text-white font-medium">42 Abu Dhabi</span> and pursuing my B.Sc. at{" "}
                         <span className="text-white font-medium">Arab Open University</span>, I specialize in the
                         intersection of backend engineering, agentic AI, and autonomous systems.
@@ -31,7 +31,7 @@ export const About = () => {
                     <motion.p variants={{ hidden: { opacity: 0, x: -10 }, visible: { opacity: 1, x: 0 } }}>
                         From reducing patient appointment times by <span className="text-cyan-400 font-bold">93%</span> at{" "}
                         <span className="text-white">Cleveland Clinic Abu Dhabi</span> to winning hackathons as a solo developer,
-                        my focus is on building production-ready AI systems that deliver measurable impact. I've led mentorship
+                        my focus is on building production-ready AI systems that deliver measurable impact. I&apos;ve led mentorship
                         programs for <span className="text-white">ADEK, ADNOC, and the Ministry of Defense</span>, teaching
                         the next generation of AI engineers.
                     </motion.p>

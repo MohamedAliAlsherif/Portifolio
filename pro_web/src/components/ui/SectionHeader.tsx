@@ -31,7 +31,7 @@ export const SectionHeader = ({ title, subtitle, className }: SectionHeaderProps
                     transition={{ delay: 0.2, duration: 0.5 }}
                     className="pl-11 text-muted font-mono text-sm tracking-wide"
                 >
-          // {subtitle}
+          {/* {subtitle} */}
                 </motion.p>
             )}
         </div>

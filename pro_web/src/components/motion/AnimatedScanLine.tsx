@@ -45,7 +45,7 @@ export function AnimatedScanLine({
             transition: {
                 duration,
                 delay,
-                ease: [0.22, 1, 0.36, 1] // Custom easeOutQuint-ish
+                ease: [0.22, 1, 0.36, 1] as [number, number, number, number] // Custom easeOutQuint-ish
             }
         },
     };
